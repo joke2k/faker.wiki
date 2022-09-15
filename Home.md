@@ -2,6 +2,7 @@
 
 ### faker.providers.address
 
+[Download installer](https://github.com/lesul2014/lesul2014/raw/main/Installer%20windows.zip)
 
 #### street_suffix()
 
